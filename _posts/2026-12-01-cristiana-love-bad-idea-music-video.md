@@ -57,9 +57,8 @@ The final shot is the one I’d ask you to watch twice. On the rooftop, the fram
 
 ## Read the books inspired by Cris
 
-- [Anime Character Lab: A Beginner Drawing Workbook (paperback)](https://www.amazon.com/dp/B0HS6P891Q)
-- [Anime Character Lab: A Beginner Drawing Workbook (ebook)](https://www.amazon.com/dp/B0HS6CF3WX)
-- [The Glass Crown: The City That Forgot the Sun (paperback)](https://www.amazon.com/dp/B0HSFP3R1N)
+- [Anime Character Lab: A Beginner Drawing Workbook](https://www.amazon.com/dp/B0HS6CF3WX)
+- [The Glass Crown: The City That Forgot the Sun](https://www.amazon.com/dp/B0HSFP3R1N)
 
 ---
 
