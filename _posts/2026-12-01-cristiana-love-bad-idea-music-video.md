@@ -7,7 +7,7 @@ meta-description: 'Watch the ProjectKhaled widescreen edit of Cristiana Love’s
 excerpt: 'Cris walks toward the camera on a subway platform. In her short, I’m watching her face. In the widescreen edit, I start wondering where she’s headed.'
 date: 2026-12-01
 author: Khaled Adad
-image: https://i.ytimg.com/vi/0I9mNCYHnKM/maxresdefault.jpg
+image: /img/bad-idea-cover_video.jpg
 share-img: https://i.ytimg.com/vi/0I9mNCYHnKM/maxresdefault.jpg
 tags:
   - Music
