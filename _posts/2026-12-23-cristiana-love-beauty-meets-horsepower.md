@@ -5,7 +5,7 @@ subtitle: "From the recording studio to the motorcycle showroom, exploring anoth
 meta-title: "Cristiana Love – Beauty Meets Horsepower | Overwatch OS"
 meta-description: "Watch Cristiana Love in a Harley-Davidson-inspired fashion film and explore how Overwatch OS combines modeling, motorcycle culture, and AI-assisted media production."
 excerpt: "Some people model the machine. Others make you remember who was standing next to it."
-date: 2026-12-23
+date: 2026-12-23 00:00:00 -0600
 author: Khaled Adad
 image: /img/cristiana-love-harley-davidson-cover.png
 share-img: https://projectkhaled.com/img/cristiana-love-harley-davidson-cover.png
