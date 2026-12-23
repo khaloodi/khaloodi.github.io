@@ -1,4 +1,3 @@
-
 ---
 layout: post
 title: "Cristiana Love | Beauty Meets Horsepower: A Harley-Davidson-Inspired Fashion Film"
