@@ -22,7 +22,6 @@ tags:
   - Artificial Intelligence
 permalink: /cristiana-love-beauty-meets-horsepower/
 ---
-
 <iframe
   src="https://www.youtube-nocookie.com/embed/Ju5vmGkLoVU"
   title="Cristiana Love | Beauty Meets Horsepower"
