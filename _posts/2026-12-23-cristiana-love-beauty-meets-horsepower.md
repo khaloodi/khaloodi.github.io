@@ -120,7 +120,7 @@ If this short is how you discovered Cris, I'd encourage you to listen to her mus
 
 ## More from ProjectKhaled and Overwatch OS
 
-- [Cristiana Love’s “BAD IDEA” | Overwatch OS Artist Spotlight](https://projectkhaled.com/cristiana-love-bad-idea-artist-spotlight/)
+- [Cristiana Love’s “BAD IDEA” — Overwatch OS Artist Spotlight](https://projectkhaled.com/cristiana-love-bad-idea-artist-spotlight/)
 - [The Car Stands Up. Cris Stays. Making “First Contact” With Cristiana Love](https://projectkhaled.com/cristiana-love-first-contact/)
 - [Watch the ProjectKhaled “BAD IDEA” music video](https://youtu.be/0I9mNCYHnKM)
 - [From the Sketchbook to the Screen](https://projectkhaled.com/cristiana-love-bad-idea-lyric-video/)
