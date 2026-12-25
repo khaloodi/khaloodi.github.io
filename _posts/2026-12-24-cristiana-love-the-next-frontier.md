@@ -7,8 +7,8 @@ meta-description: "Watch The Next Frontier featuring Cristiana Love and Khaled A
 excerpt: "The training is one part of the story. The equipment on the table is another. The Next Frontier brings both sides of Overwatch OS into the same frame."
 date: 2026-12-24
 author: Khaled Adad
-image: /img/the-next-frontier-cover.png
-share-img: https://projectkhaled.com/img/the-next-frontier-cover.png
+image: /img/the-next-frontier.png
+share-img: https://projectkhaled.com/img/the-next-frontier.png
 tags:
   - Cristiana Love
   - Overwatch OS
