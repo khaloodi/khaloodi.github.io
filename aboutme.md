@@ -1,5 +1,6 @@
 ---
 layout: page
+permalink: /aboutme/
 title: About Khaled Adad
 meta-title: "Khaled Adad | Professional Biography | ProjectKhaled"
 meta-description: "Meet Khaled Adad, a technologist working across software and systems engineering, cybersecurity, applied R&D, and Overwatch Technologies."
