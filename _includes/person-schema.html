@@ -1,0 +1,24 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": {{ seo_canonical | append: '#profile' | jsonify }},
+  "url": {{ seo_canonical | jsonify }},
+  "name": {{ page.meta-title | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": {{ seo_canonical | append: '#person' | jsonify }},
+    "name": {{ site.author.name | jsonify }},
+    "alternateName": "ProjectKhaled",
+    "url": {{ seo_canonical | jsonify }},
+    "description": "Technologist working across software and systems engineering, cybersecurity and applied R&D.",
+    "image": {{ seo_image | jsonify }},
+    "sameAs": [
+      "https://github.com/khaloodi",
+      "https://www.youtube.com/@projectKhaled",
+      "https://www.instagram.com/projectkhaled/",
+      "https://www.twitch.tv/projectKhaled"
+    ]
+  }
+}
+</script>
