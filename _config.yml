@@ -17,8 +17,8 @@ baseurl: ""
 title: 📁 projectKhaled
 
 # Short description of your site
-# description: 🗞️ Daily Bugle 🕸️
-share-title: Welcome to my blog!
+description: "Khaled Adad’s engineering portfolio and technical blog, covering software, systems engineering, cybersecurity, data analytics and Overwatch Technologies."
+share-title: ProjectKhaled | Khaled Adad
 # --- Navigation bar options --- #
 
 # List of links in the navigation bar
@@ -32,7 +32,7 @@ navbar-links:
       # - Overwatch - Drone Mapping Startup: "https://www.khaledadad.com/drone-inspections-landing/"
       # - Stock Portfolio Analysis - MS Business Analytics Capstone: "https://www.khaledadad.com/capstone/"
     "A+ Trainer": "aplus-port-trainer"
-    About Me: "aboutme"
+    About Me: "aboutme.html"
     ❤ Support: "https://buymeacoffee.com/kadad1312d"
 #   Blog: ""
 #   Corpus: "corpus"
@@ -88,7 +88,7 @@ social-network-links:
   youtube: "@projectKhaled"
   twitch: projectKhaled
   # email: "kadad1312@gmail.com"
-  # github: khaloodi
+  github: khaloodi
   # linkedin: khaledadad
   # twitter: AdadKhaled
 #  reddit: yourname

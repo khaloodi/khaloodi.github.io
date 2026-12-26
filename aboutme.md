@@ -1,8 +1,15 @@
 ---
 layout: page
-title: About Me
+title: About Khaled Adad
+meta-title: "Khaled Adad | Professional Biography | ProjectKhaled"
+meta-description: "Meet Khaled Adad, a technologist working across software and systems engineering, cybersecurity, applied R&D, and Overwatch Technologies."
+profile-page: true
+share-img: /img/khaled-adad-portrait.jpg
+image-alt: "Portrait of Khaled Adad"
 subtitle: Learning tech in public as Project Khaled. Building it at Overwatch Technologies.
 ---
+
+![Portrait of Khaled Adad](/img/khaled-adad-portrait.jpg)
 
 Hi, I’m **Khaled Adad**, a technologist working across **software and systems engineering, cybersecurity, and applied R&D**.
 
@@ -20,7 +27,7 @@ Everything I do falls under two names:
 | **The idea** | Watch me learn tech, one certification at a time | Here’s what I build with what I learn |
 | **Where it lives** | [YouTube](https://youtube.com/@projectkhaled), [Instagram](https://instagram.com/projectkhaled), Threads, this blog, and my newsletter | [Instagram](https://instagram.com/overwatch.technologies), [Overwatch OS](https://overwatch-os.vercel.app), and the lab posts on this blog |
 
-This website is home base for both: part portfolio, part study journal, and part lab notebook.
+This website is home base for both: part portfolio, part study journal, and part lab notebook. Explore my public code and technical projects on [GitHub](https://github.com/khaloodi), watch my [YouTube channel](https://www.youtube.com/@projectKhaled), or follow [Project Khaled on Instagram](https://www.instagram.com/projectkhaled/) and [Twitch](https://www.twitch.tv/projectKhaled).
 
 ---
 
